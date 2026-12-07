@@ -1,0 +1,7 @@
+node_modules
+sanity/node_modules
+dist
+sanity/dist
+.env
+.env.*
+.sanity
